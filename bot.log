@@ -1,0 +1,435 @@
+2026-03-10 18:09:11,775 | INFO | attendance_bot | Запуск бота
+2026-03-10 18:09:13,224 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-03-10 18:09:13,224 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-03-10 18:09:13,224 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-03-10 18:09:13,225 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-03-10 18:09:13,225 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-03-10 18:09:16,248 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot7959891811:AAEq5nsujDX04nIoXMImyzplcYL0mxFsvjU/getMe "HTTP/1.1 200 OK"
+2026-03-10 18:09:16,344 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot7959891811:AAEq5nsujDX04nIoXMImyzplcYL0mxFsvjU/setMyCommands "HTTP/1.1 200 OK"
+2026-03-10 18:09:16,434 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot7959891811:AAEq5nsujDX04nIoXMImyzplcYL0mxFsvjU/setMyCommands "HTTP/1.1 200 OK"
+2026-03-10 18:09:16,509 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot7959891811:AAEq5nsujDX04nIoXMImyzplcYL0mxFsvjU/deleteWebhook "HTTP/1.1 200 OK"
+2026-03-10 18:09:16,519 | INFO | apscheduler.scheduler | Added job "late_notice_08:30" to job store "default"
+2026-03-10 18:09:16,520 | INFO | apscheduler.scheduler | Added job "late_notice_10:00" to job store "default"
+2026-03-10 18:09:16,521 | INFO | apscheduler.scheduler | Added job "late_notice_11:30" to job store "default"
+2026-03-10 18:09:16,521 | INFO | apscheduler.scheduler | Added job "late_notice_13:30" to job store "default"
+2026-03-10 18:09:16,522 | INFO | apscheduler.scheduler | Added job "late_notice_15:00" to job store "default"
+2026-03-10 18:09:16,522 | INFO | apscheduler.scheduler | Scheduler started
+2026-03-10 18:09:16,522 | INFO | telegram.ext.Application | Application started
+2026-03-10 18:09:26,815 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot7959891811:AAEq5nsujDX04nIoXMImyzplcYL0mxFsvjU/getUpdates "HTTP/1.1 200 OK"
+2026-03-10 18:09:36,898 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot7959891811:AAEq5nsujDX04nIoXMImyzplcYL0mxFsvjU/getUpdates "HTTP/1.1 200 OK"
+2026-03-10 18:09:46,975 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot7959891811:AAEq5nsujDX04nIoXMImyzplcYL0mxFsvjU/getUpdates "HTTP/1.1 200 OK"
+2026-03-10 18:09:57,049 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot7959891811:AAEq5nsujDX04nIoXMImyzplcYL0mxFsvjU/getUpdates "HTTP/1.1 200 OK"
+2026-03-10 18:10:07,123 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot7959891811:AAEq5nsujDX04nIoXMImyzplcYL0mxFsvjU/getUpdates "HTTP/1.1 200 OK"
+2026-03-10 18:10:11,880 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot7959891811:AAEq5nsujDX04nIoXMImyzplcYL0mxFsvjU/getUpdates "HTTP/1.1 200 OK"
+2026-03-10 18:10:12,241 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot7959891811:AAEq5nsujDX04nIoXMImyzplcYL0mxFsvjU/sendMessage "HTTP/1.1 200 OK"
+2026-03-10 18:10:21,968 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot7959891811:AAEq5nsujDX04nIoXMImyzplcYL0mxFsvjU/getUpdates "HTTP/1.1 200 OK"
+2026-03-10 18:10:24,737 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot7959891811:AAEq5nsujDX04nIoXMImyzplcYL0mxFsvjU/getUpdates "HTTP/1.1 200 OK"
+2026-03-10 18:10:25,245 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot7959891811:AAEq5nsujDX04nIoXMImyzplcYL0mxFsvjU/sendMessage "HTTP/1.1 200 OK"
+2026-03-10 18:10:28,552 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot7959891811:AAEq5nsujDX04nIoXMImyzplcYL0mxFsvjU/getUpdates "HTTP/1.1 200 OK"
+2026-03-10 18:10:28,713 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot7959891811:AAEq5nsujDX04nIoXMImyzplcYL0mxFsvjU/sendMessage "HTTP/1.1 200 OK"
+2026-03-10 18:10:29,274 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot7959891811:AAEq5nsujDX04nIoXMImyzplcYL0mxFsvjU/getUpdates "HTTP/1.1 200 OK"
+2026-03-10 18:10:29,434 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot7959891811:AAEq5nsujDX04nIoXMImyzplcYL0mxFsvjU/sendMessage "HTTP/1.1 200 OK"
+2026-03-10 18:10:32,708 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot7959891811:AAEq5nsujDX04nIoXMImyzplcYL0mxFsvjU/getUpdates "HTTP/1.1 200 OK"
+2026-03-10 18:10:32,915 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot7959891811:AAEq5nsujDX04nIoXMImyzplcYL0mxFsvjU/sendMessage "HTTP/1.1 200 OK"
+2026-03-10 18:10:34,384 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot7959891811:AAEq5nsujDX04nIoXMImyzplcYL0mxFsvjU/getUpdates "HTTP/1.1 200 OK"
+2026-03-10 18:10:34,532 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot7959891811:AAEq5nsujDX04nIoXMImyzplcYL0mxFsvjU/sendMessage "HTTP/1.1 200 OK"
+2026-03-10 18:10:36,139 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot7959891811:AAEq5nsujDX04nIoXMImyzplcYL0mxFsvjU/getUpdates "HTTP/1.1 200 OK"
+2026-03-10 18:10:36,284 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot7959891811:AAEq5nsujDX04nIoXMImyzplcYL0mxFsvjU/sendMessage "HTTP/1.1 200 OK"
+2026-03-10 18:10:43,375 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot7959891811:AAEq5nsujDX04nIoXMImyzplcYL0mxFsvjU/getUpdates "HTTP/1.1 200 OK"
+2026-03-10 18:10:43,719 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot7959891811:AAEq5nsujDX04nIoXMImyzplcYL0mxFsvjU/sendMessage "HTTP/1.1 200 OK"
+2026-03-10 18:10:53,476 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot7959891811:AAEq5nsujDX04nIoXMImyzplcYL0mxFsvjU/getUpdates "HTTP/1.1 200 OK"
+2026-03-10 18:11:03,557 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot7959891811:AAEq5nsujDX04nIoXMImyzplcYL0mxFsvjU/getUpdates "HTTP/1.1 200 OK"
+2026-03-10 18:11:13,632 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot7959891811:AAEq5nsujDX04nIoXMImyzplcYL0mxFsvjU/getUpdates "HTTP/1.1 200 OK"
+2026-03-10 18:11:23,711 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot7959891811:AAEq5nsujDX04nIoXMImyzplcYL0mxFsvjU/getUpdates "HTTP/1.1 200 OK"
+2026-03-10 18:11:33,785 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot7959891811:AAEq5nsujDX04nIoXMImyzplcYL0mxFsvjU/getUpdates "HTTP/1.1 200 OK"
+2026-03-10 18:11:41,185 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot7959891811:AAEq5nsujDX04nIoXMImyzplcYL0mxFsvjU/getUpdates "HTTP/1.1 200 OK"
+2026-03-10 18:11:41,256 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot7959891811:AAEq5nsujDX04nIoXMImyzplcYL0mxFsvjU/getUpdates "HTTP/1.1 200 OK"
+2026-03-10 18:11:51,347 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot7959891811:AAEq5nsujDX04nIoXMImyzplcYL0mxFsvjU/getUpdates "HTTP/1.1 200 OK"
+2026-03-10 18:11:52,368 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot7959891811:AAEq5nsujDX04nIoXMImyzplcYL0mxFsvjU/getUpdates "HTTP/1.1 200 OK"
+2026-03-10 18:11:59,058 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot7959891811:AAEq5nsujDX04nIoXMImyzplcYL0mxFsvjU/getUpdates "HTTP/1.1 200 OK"
+2026-03-10 18:11:59,358 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot7959891811:AAEq5nsujDX04nIoXMImyzplcYL0mxFsvjU/sendMessage "HTTP/1.1 200 OK"
+2026-03-10 18:12:03,444 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot7959891811:AAEq5nsujDX04nIoXMImyzplcYL0mxFsvjU/getUpdates "HTTP/1.1 200 OK"
+2026-03-10 18:12:03,556 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot7959891811:AAEq5nsujDX04nIoXMImyzplcYL0mxFsvjU/sendMessage "HTTP/1.1 200 OK"
+2026-03-10 18:12:03,671 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot7959891811:AAEq5nsujDX04nIoXMImyzplcYL0mxFsvjU/sendMessage "HTTP/1.1 200 OK"
+2026-03-10 18:12:08,058 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot7959891811:AAEq5nsujDX04nIoXMImyzplcYL0mxFsvjU/getUpdates "HTTP/1.1 200 OK"
+2026-03-10 18:12:08,176 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot7959891811:AAEq5nsujDX04nIoXMImyzplcYL0mxFsvjU/sendMessage "HTTP/1.1 200 OK"
+2026-03-10 18:12:18,140 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot7959891811:AAEq5nsujDX04nIoXMImyzplcYL0mxFsvjU/getUpdates "HTTP/1.1 200 OK"
+2026-03-10 18:12:20,316 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot7959891811:AAEq5nsujDX04nIoXMImyzplcYL0mxFsvjU/getUpdates "HTTP/1.1 200 OK"
+2026-03-10 18:12:20,670 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot7959891811:AAEq5nsujDX04nIoXMImyzplcYL0mxFsvjU/sendMessage "HTTP/1.1 200 OK"
+2026-03-10 18:12:23,191 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot7959891811:AAEq5nsujDX04nIoXMImyzplcYL0mxFsvjU/getUpdates "HTTP/1.1 200 OK"
+2026-03-10 18:12:23,364 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot7959891811:AAEq5nsujDX04nIoXMImyzplcYL0mxFsvjU/sendMessage "HTTP/1.1 200 OK"
+2026-03-10 18:12:25,635 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot7959891811:AAEq5nsujDX04nIoXMImyzplcYL0mxFsvjU/getUpdates "HTTP/1.1 200 OK"
+2026-03-10 18:12:25,851 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot7959891811:AAEq5nsujDX04nIoXMImyzplcYL0mxFsvjU/sendDocument "HTTP/1.1 200 OK"
+2026-03-10 18:12:35,767 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot7959891811:AAEq5nsujDX04nIoXMImyzplcYL0mxFsvjU/getUpdates "HTTP/1.1 200 OK"
+2026-03-10 18:12:45,838 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot7959891811:AAEq5nsujDX04nIoXMImyzplcYL0mxFsvjU/getUpdates "HTTP/1.1 200 OK"
+2026-03-10 18:12:55,913 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot7959891811:AAEq5nsujDX04nIoXMImyzplcYL0mxFsvjU/getUpdates "HTTP/1.1 200 OK"
+2026-03-10 18:13:05,992 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot7959891811:AAEq5nsujDX04nIoXMImyzplcYL0mxFsvjU/getUpdates "HTTP/1.1 200 OK"
+2026-03-10 18:13:16,073 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot7959891811:AAEq5nsujDX04nIoXMImyzplcYL0mxFsvjU/getUpdates "HTTP/1.1 200 OK"
+2026-03-10 18:13:26,148 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot7959891811:AAEq5nsujDX04nIoXMImyzplcYL0mxFsvjU/getUpdates "HTTP/1.1 200 OK"
+2026-03-10 18:13:36,220 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot7959891811:AAEq5nsujDX04nIoXMImyzplcYL0mxFsvjU/getUpdates "HTTP/1.1 200 OK"
+2026-03-10 18:13:46,293 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot7959891811:AAEq5nsujDX04nIoXMImyzplcYL0mxFsvjU/getUpdates "HTTP/1.1 200 OK"
+2026-03-10 18:13:56,372 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot7959891811:AAEq5nsujDX04nIoXMImyzplcYL0mxFsvjU/getUpdates "HTTP/1.1 200 OK"
+2026-03-10 18:14:06,456 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot7959891811:AAEq5nsujDX04nIoXMImyzplcYL0mxFsvjU/getUpdates "HTTP/1.1 200 OK"
+2026-03-10 18:14:16,535 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot7959891811:AAEq5nsujDX04nIoXMImyzplcYL0mxFsvjU/getUpdates "HTTP/1.1 200 OK"
+2026-03-10 18:14:26,615 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot7959891811:AAEq5nsujDX04nIoXMImyzplcYL0mxFsvjU/getUpdates "HTTP/1.1 200 OK"
+2026-03-10 18:14:36,688 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot7959891811:AAEq5nsujDX04nIoXMImyzplcYL0mxFsvjU/getUpdates "HTTP/1.1 200 OK"
+2026-03-10 18:14:46,765 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot7959891811:AAEq5nsujDX04nIoXMImyzplcYL0mxFsvjU/getUpdates "HTTP/1.1 200 OK"
+2026-03-10 18:14:56,839 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot7959891811:AAEq5nsujDX04nIoXMImyzplcYL0mxFsvjU/getUpdates "HTTP/1.1 200 OK"
+2026-03-10 18:15:06,919 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot7959891811:AAEq5nsujDX04nIoXMImyzplcYL0mxFsvjU/getUpdates "HTTP/1.1 200 OK"
+2026-03-10 18:15:16,988 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot7959891811:AAEq5nsujDX04nIoXMImyzplcYL0mxFsvjU/getUpdates "HTTP/1.1 200 OK"
+2026-03-10 18:15:27,065 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot7959891811:AAEq5nsujDX04nIoXMImyzplcYL0mxFsvjU/getUpdates "HTTP/1.1 200 OK"
+2026-03-10 18:15:37,161 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot7959891811:AAEq5nsujDX04nIoXMImyzplcYL0mxFsvjU/getUpdates "HTTP/1.1 200 OK"
+2026-03-10 18:15:47,238 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot7959891811:AAEq5nsujDX04nIoXMImyzplcYL0mxFsvjU/getUpdates "HTTP/1.1 200 OK"
+2026-03-10 18:15:57,318 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot7959891811:AAEq5nsujDX04nIoXMImyzplcYL0mxFsvjU/getUpdates "HTTP/1.1 200 OK"
+2026-03-10 18:16:07,400 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot7959891811:AAEq5nsujDX04nIoXMImyzplcYL0mxFsvjU/getUpdates "HTTP/1.1 200 OK"
+2026-03-10 18:16:17,478 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot7959891811:AAEq5nsujDX04nIoXMImyzplcYL0mxFsvjU/getUpdates "HTTP/1.1 200 OK"
+2026-03-10 18:16:27,554 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot7959891811:AAEq5nsujDX04nIoXMImyzplcYL0mxFsvjU/getUpdates "HTTP/1.1 200 OK"
+2026-03-10 18:16:37,632 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot7959891811:AAEq5nsujDX04nIoXMImyzplcYL0mxFsvjU/getUpdates "HTTP/1.1 200 OK"
+2026-03-10 18:16:47,708 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot7959891811:AAEq5nsujDX04nIoXMImyzplcYL0mxFsvjU/getUpdates "HTTP/1.1 200 OK"
+2026-03-10 18:16:57,779 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot7959891811:AAEq5nsujDX04nIoXMImyzplcYL0mxFsvjU/getUpdates "HTTP/1.1 200 OK"
+2026-03-10 18:17:07,854 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot7959891811:AAEq5nsujDX04nIoXMImyzplcYL0mxFsvjU/getUpdates "HTTP/1.1 200 OK"
+2026-03-10 18:17:17,936 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot7959891811:AAEq5nsujDX04nIoXMImyzplcYL0mxFsvjU/getUpdates "HTTP/1.1 200 OK"
+2026-03-10 18:17:28,015 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot7959891811:AAEq5nsujDX04nIoXMImyzplcYL0mxFsvjU/getUpdates "HTTP/1.1 200 OK"
+2026-03-10 18:17:38,101 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot7959891811:AAEq5nsujDX04nIoXMImyzplcYL0mxFsvjU/getUpdates "HTTP/1.1 200 OK"
+2026-03-10 18:17:48,174 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot7959891811:AAEq5nsujDX04nIoXMImyzplcYL0mxFsvjU/getUpdates "HTTP/1.1 200 OK"
+2026-03-10 18:17:58,255 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot7959891811:AAEq5nsujDX04nIoXMImyzplcYL0mxFsvjU/getUpdates "HTTP/1.1 200 OK"
+2026-03-10 18:18:08,329 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot7959891811:AAEq5nsujDX04nIoXMImyzplcYL0mxFsvjU/getUpdates "HTTP/1.1 200 OK"
+2026-03-10 18:18:18,407 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot7959891811:AAEq5nsujDX04nIoXMImyzplcYL0mxFsvjU/getUpdates "HTTP/1.1 200 OK"
+2026-03-10 18:18:28,486 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot7959891811:AAEq5nsujDX04nIoXMImyzplcYL0mxFsvjU/getUpdates "HTTP/1.1 200 OK"
+2026-03-10 18:18:38,557 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot7959891811:AAEq5nsujDX04nIoXMImyzplcYL0mxFsvjU/getUpdates "HTTP/1.1 200 OK"
+2026-03-10 18:18:48,631 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot7959891811:AAEq5nsujDX04nIoXMImyzplcYL0mxFsvjU/getUpdates "HTTP/1.1 200 OK"
+2026-03-10 18:18:58,706 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot7959891811:AAEq5nsujDX04nIoXMImyzplcYL0mxFsvjU/getUpdates "HTTP/1.1 200 OK"
+2026-03-10 18:19:08,777 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot7959891811:AAEq5nsujDX04nIoXMImyzplcYL0mxFsvjU/getUpdates "HTTP/1.1 200 OK"
+2026-03-10 18:19:18,847 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot7959891811:AAEq5nsujDX04nIoXMImyzplcYL0mxFsvjU/getUpdates "HTTP/1.1 200 OK"
+2026-03-10 18:19:28,931 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot7959891811:AAEq5nsujDX04nIoXMImyzplcYL0mxFsvjU/getUpdates "HTTP/1.1 200 OK"
+2026-03-10 18:19:39,008 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot7959891811:AAEq5nsujDX04nIoXMImyzplcYL0mxFsvjU/getUpdates "HTTP/1.1 200 OK"
+2026-03-10 18:19:49,080 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot7959891811:AAEq5nsujDX04nIoXMImyzplcYL0mxFsvjU/getUpdates "HTTP/1.1 200 OK"
+2026-03-10 18:19:59,157 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot7959891811:AAEq5nsujDX04nIoXMImyzplcYL0mxFsvjU/getUpdates "HTTP/1.1 200 OK"
+2026-03-10 18:20:09,233 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot7959891811:AAEq5nsujDX04nIoXMImyzplcYL0mxFsvjU/getUpdates "HTTP/1.1 200 OK"
+2026-03-10 18:20:19,319 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot7959891811:AAEq5nsujDX04nIoXMImyzplcYL0mxFsvjU/getUpdates "HTTP/1.1 200 OK"
+2026-03-10 18:20:33,469 | INFO | attendance_bot | Запуск бота
+2026-03-10 18:20:35,323 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-03-10 18:20:35,324 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-03-10 18:20:35,324 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-03-10 18:20:35,324 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-03-10 18:20:35,325 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-03-10 18:20:35,783 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot7959891811:AAEq5nsujDX04nIoXMImyzplcYL0mxFsvjU/getMe "HTTP/1.1 200 OK"
+2026-03-10 18:20:35,894 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot7959891811:AAEq5nsujDX04nIoXMImyzplcYL0mxFsvjU/setMyCommands "HTTP/1.1 200 OK"
+2026-03-10 18:20:35,987 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot7959891811:AAEq5nsujDX04nIoXMImyzplcYL0mxFsvjU/setMyCommands "HTTP/1.1 200 OK"
+2026-03-10 18:20:36,056 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot7959891811:AAEq5nsujDX04nIoXMImyzplcYL0mxFsvjU/deleteWebhook "HTTP/1.1 200 OK"
+2026-03-10 18:20:36,058 | INFO | apscheduler.scheduler | Added job "late_notice_08:30" to job store "default"
+2026-03-10 18:20:36,058 | INFO | apscheduler.scheduler | Added job "late_notice_10:00" to job store "default"
+2026-03-10 18:20:36,059 | INFO | apscheduler.scheduler | Added job "late_notice_11:30" to job store "default"
+2026-03-10 18:20:36,059 | INFO | apscheduler.scheduler | Added job "late_notice_13:30" to job store "default"
+2026-03-10 18:20:36,059 | INFO | apscheduler.scheduler | Added job "late_notice_15:00" to job store "default"
+2026-03-10 18:20:36,059 | INFO | apscheduler.scheduler | Scheduler started
+2026-03-10 18:20:36,059 | INFO | telegram.ext.Application | Application started
+2026-03-10 18:20:40,397 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot7959891811:AAEq5nsujDX04nIoXMImyzplcYL0mxFsvjU/getUpdates "HTTP/1.1 200 OK"
+2026-03-10 18:20:40,573 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot7959891811:AAEq5nsujDX04nIoXMImyzplcYL0mxFsvjU/sendMessage "HTTP/1.1 200 OK"
+2026-03-10 18:20:43,331 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot7959891811:AAEq5nsujDX04nIoXMImyzplcYL0mxFsvjU/getUpdates "HTTP/1.1 200 OK"
+2026-03-10 18:20:43,516 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot7959891811:AAEq5nsujDX04nIoXMImyzplcYL0mxFsvjU/sendDocument "HTTP/1.1 200 OK"
+2026-03-10 18:20:53,075 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot7959891811:AAEq5nsujDX04nIoXMImyzplcYL0mxFsvjU/getUpdates "HTTP/1.1 200 OK"
+2026-03-10 18:20:58,122 | ERROR | attendance_bot | Необработанная ошибка
+Traceback (most recent call last):
+  File "C:\Users\bahti\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\httpx\_transports\default.py", line 101, in map_httpcore_exceptions
+    yield
+  File "C:\Users\bahti\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\httpx\_transports\default.py", line 394, in handle_async_request
+    resp = await self._pool.handle_async_request(req)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\bahti\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\httpcore\_async\connection_pool.py", line 256, in handle_async_request
+    raise exc from None
+  File "C:\Users\bahti\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\httpcore\_async\connection_pool.py", line 236, in handle_async_request
+    response = await connection.handle_async_request(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        pool_request.request
+        ^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\bahti\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\httpcore\_async\http_proxy.py", line 316, in handle_async_request
+    stream = await stream.start_tls(**kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\bahti\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\httpcore\_async\http11.py", line 376, in start_tls
+    return await self._stream.start_tls(ssl_context, server_hostname, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\bahti\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\httpcore\_backends\anyio.py", line 67, in start_tls
+    with map_exceptions(exc_map):
+         ~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\bahti\AppData\Local\Python\pythoncore-3.14-64\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\bahti\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\httpcore\_exceptions.py", line 14, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore.ConnectTimeout
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\bahti\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\telegram\request\_httpxrequest.py", line 279, in do_request
+    res = await self._client.request(
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\bahti\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\httpx\_client.py", line 1540, in request
+    return await self.send(request, auth=auth, follow_redirects=follow_redirects)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\bahti\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\httpx\_client.py", line 1629, in send
+    response = await self._send_handling_auth(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\Users\bahti\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\httpx\_client.py", line 1657, in _send_handling_auth
+    response = await self._send_handling_redirects(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "C:\Users\bahti\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\httpx\_client.py", line 1694, in _send_handling_redirects
+    response = await self._send_single_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\bahti\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\httpx\_client.py", line 1730, in _send_single_request
+    response = await transport.handle_async_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\bahti\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\httpx\_transports\default.py", line 393, in handle_async_request
+    with map_httpcore_exceptions():
+         ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\bahti\AppData\Local\Python\pythoncore-3.14-64\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\bahti\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\httpx\_transports\default.py", line 118, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx.ConnectTimeout
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\bahti\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\telegram\ext\_application.py", line 1315, in process_update
+    await coroutine
+  File "C:\Users\bahti\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\telegram\ext\_handlers\basehandler.py", line 159, in handle_update
+    return await self.callback(update, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\bahti\Desktop\БОТ ТГ\attendance_bot.py", line 822, in group_text_router
+    await message.reply_text(f"Опоздание сохранено: {detected_pair} пара.")
+  File "C:\Users\bahti\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\telegram\_message.py", line 2068, in reply_text
+    return await self.get_bot().send_message(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<21 lines>...
+    )
+    ^
+  File "C:\Users\bahti\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\telegram\ext\_extbot.py", line 3115, in send_message
+    return await super().send_message(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<23 lines>...
+    )
+    ^
+  File "C:\Users\bahti\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\telegram\_bot.py", line 1122, in send_message
+    return await self._send_message(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<21 lines>...
+    )
+    ^
+  File "C:\Users\bahti\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\telegram\ext\_extbot.py", line 629, in _send_message
+    result = await super()._send_message(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<23 lines>...
+    )
+    ^
+  File "C:\Users\bahti\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\telegram\_bot.py", line 819, in _send_message
+    result = await self._post(
+             ^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\bahti\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\telegram\_bot.py", line 703, in _post
+    return await self._do_post(
+           ^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\bahti\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\telegram\ext\_extbot.py", line 369, in _do_post
+    return await super()._do_post(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\bahti\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\telegram\_bot.py", line 732, in _do_post
+    result = await request.post(
+             ^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\bahti\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\telegram\request\_baserequest.py", line 198, in post
+    result = await self._request_wrapper(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\bahti\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\telegram\request\_baserequest.py", line 305, in _request_wrapper
+    code, payload = await self.do_request(
+                    ^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\bahti\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\telegram\request\_httpxrequest.py", line 296, in do_request
+    raise TimedOut from err
+telegram.error.TimedOut: Timed out
+2026-03-10 18:21:03,169 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot7959891811:AAEq5nsujDX04nIoXMImyzplcYL0mxFsvjU/getUpdates "HTTP/1.1 200 OK"
+2026-03-10 18:21:13,249 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot7959891811:AAEq5nsujDX04nIoXMImyzplcYL0mxFsvjU/getUpdates "HTTP/1.1 200 OK"
+2026-03-10 18:21:22,655 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot7959891811:AAEq5nsujDX04nIoXMImyzplcYL0mxFsvjU/getUpdates "HTTP/1.1 200 OK"
+2026-03-10 18:21:27,693 | ERROR | attendance_bot | Необработанная ошибка
+Traceback (most recent call last):
+  File "C:\Users\bahti\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\httpx\_transports\default.py", line 101, in map_httpcore_exceptions
+    yield
+  File "C:\Users\bahti\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\httpx\_transports\default.py", line 394, in handle_async_request
+    resp = await self._pool.handle_async_request(req)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\bahti\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\httpcore\_async\connection_pool.py", line 256, in handle_async_request
+    raise exc from None
+  File "C:\Users\bahti\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\httpcore\_async\connection_pool.py", line 236, in handle_async_request
+    response = await connection.handle_async_request(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        pool_request.request
+        ^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\bahti\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\httpcore\_async\http_proxy.py", line 316, in handle_async_request
+    stream = await stream.start_tls(**kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\bahti\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\httpcore\_async\http11.py", line 376, in start_tls
+    return await self._stream.start_tls(ssl_context, server_hostname, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\bahti\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\httpcore\_backends\anyio.py", line 67, in start_tls
+    with map_exceptions(exc_map):
+         ~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\bahti\AppData\Local\Python\pythoncore-3.14-64\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\bahti\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\httpcore\_exceptions.py", line 14, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore.ConnectTimeout
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\bahti\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\telegram\request\_httpxrequest.py", line 279, in do_request
+    res = await self._client.request(
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\bahti\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\httpx\_client.py", line 1540, in request
+    return await self.send(request, auth=auth, follow_redirects=follow_redirects)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\bahti\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\httpx\_client.py", line 1629, in send
+    response = await self._send_handling_auth(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\Users\bahti\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\httpx\_client.py", line 1657, in _send_handling_auth
+    response = await self._send_handling_redirects(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "C:\Users\bahti\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\httpx\_client.py", line 1694, in _send_handling_redirects
+    response = await self._send_single_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\bahti\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\httpx\_client.py", line 1730, in _send_single_request
+    response = await transport.handle_async_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\bahti\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\httpx\_transports\default.py", line 393, in handle_async_request
+    with map_httpcore_exceptions():
+         ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\bahti\AppData\Local\Python\pythoncore-3.14-64\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\bahti\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\httpx\_transports\default.py", line 118, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx.ConnectTimeout
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\bahti\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\telegram\ext\_application.py", line 1315, in process_update
+    await coroutine
+  File "C:\Users\bahti\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\telegram\ext\_handlers\basehandler.py", line 159, in handle_update
+    return await self.callback(update, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\bahti\Desktop\БОТ ТГ\attendance_bot.py", line 719, in private_text_router
+    await send_late_records(update, context)
+  File "c:\Users\bahti\Desktop\БОТ ТГ\attendance_bot.py", line 677, in send_late_records
+    await update.effective_message.reply_text(
+    ...<2 lines>...
+    )
+  File "C:\Users\bahti\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\telegram\_message.py", line 2068, in reply_text
+    return await self.get_bot().send_message(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<21 lines>...
+    )
+    ^
+  File "C:\Users\bahti\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\telegram\ext\_extbot.py", line 3115, in send_message
+    return await super().send_message(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<23 lines>...
+    )
+    ^
+  File "C:\Users\bahti\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\telegram\_bot.py", line 1122, in send_message
+    return await self._send_message(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<21 lines>...
+    )
+    ^
+  File "C:\Users\bahti\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\telegram\ext\_extbot.py", line 629, in _send_message
+    result = await super()._send_message(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<23 lines>...
+    )
+    ^
+  File "C:\Users\bahti\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\telegram\_bot.py", line 819, in _send_message
+    result = await self._post(
+             ^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\bahti\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\telegram\_bot.py", line 703, in _post
+    return await self._do_post(
+           ^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\bahti\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\telegram\ext\_extbot.py", line 369, in _do_post
+    return await super()._do_post(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\bahti\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\telegram\_bot.py", line 732, in _do_post
+    result = await request.post(
+             ^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\bahti\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\telegram\request\_baserequest.py", line 198, in post
+    result = await self._request_wrapper(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\bahti\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\telegram\request\_baserequest.py", line 305, in _request_wrapper
+    code, payload = await self.do_request(
+                    ^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\bahti\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\telegram\request\_httpxrequest.py", line 296, in do_request
+    raise TimedOut from err
+telegram.error.TimedOut: Timed out
+2026-03-10 18:21:32,753 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot7959891811:AAEq5nsujDX04nIoXMImyzplcYL0mxFsvjU/getUpdates "HTTP/1.1 200 OK"
+2026-03-10 18:21:42,824 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot7959891811:AAEq5nsujDX04nIoXMImyzplcYL0mxFsvjU/getUpdates "HTTP/1.1 200 OK"
+2026-03-10 18:21:52,900 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot7959891811:AAEq5nsujDX04nIoXMImyzplcYL0mxFsvjU/getUpdates "HTTP/1.1 200 OK"
+2026-03-10 18:22:02,977 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot7959891811:AAEq5nsujDX04nIoXMImyzplcYL0mxFsvjU/getUpdates "HTTP/1.1 200 OK"
+2026-03-10 18:22:13,048 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot7959891811:AAEq5nsujDX04nIoXMImyzplcYL0mxFsvjU/getUpdates "HTTP/1.1 200 OK"
+2026-03-10 18:22:23,122 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot7959891811:AAEq5nsujDX04nIoXMImyzplcYL0mxFsvjU/getUpdates "HTTP/1.1 200 OK"
+2026-03-10 18:22:33,193 | INFO | httpx | HTTP Request: POST https://api.telegram.org/bot7959891811:AAEq5nsujDX04nIoXMImyzplcYL0mxFsvjU/getUpdates "HTTP/1.1 200 OK"

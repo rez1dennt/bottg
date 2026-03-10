@@ -1,0 +1,28 @@
+services:
+  - type: worker
+    name: metka-telegram-bot
+    runtime: python
+    plan: starter
+    buildCommand: pip install -r requirements.txt
+    startCommand: python attendance_bot.py
+    envVars:
+      - key: BOT_TOKEN
+        sync: false
+      - key: BOT_TIMEZONE
+        value: Europe/Astrakhan
+      - key: DATA_DIR
+        value: /var/data/metka
+      - key: LATE_NOTIFY_TIMES
+        value: 08:30,10:00,11:30,13:30,15:00
+      - key: BOT_CONNECT_TIMEOUT
+        value: "20"
+      - key: BOT_READ_TIMEOUT
+        value: "30"
+      - key: BOT_WRITE_TIMEOUT
+        value: "30"
+      - key: BOT_POOL_TIMEOUT
+        value: "10"
+    disk:
+      name: bot-data
+      mountPath: /var/data
+      sizeGB: 1
